@@ -1,0 +1,35 @@
+{
+  "schema": "uav-run-config/20261115-v1",
+  "label": "V0-default-local-optimization",
+  "B_max": 500,
+  "population": 40,
+  "formal_budget_enabled": false,
+  "target_environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "clarabel": "0.11.1"
+  },
+  "full_cache_capacity": 0,
+  "l2": {
+    "solver_time_limit_s": 10.0,
+    "solver_max_iter": 200,
+    "tol_gap_abs": 1e-8,
+    "tol_gap_rel": 1e-8,
+    "tol_feas": 1e-8,
+    "tol_infeas_abs": 1e-8,
+    "tol_infeas_rel": 1e-8,
+    "equilibrate_enable": true,
+    "max_threads": 1,
+    "group_solver_calls": 50,
+    "episode_time_s": 300.0,
+    "episode_fe": 4,
+    "total_time_s": 21600.0,
+    "total_fe": 2000,
+    "reserve_fe": 1,
+    "reserve_time_s": 60.0,
+    "k0": 3,
+    "rho": 0.8,
+    "delta_move": 0.001
+  }
+}

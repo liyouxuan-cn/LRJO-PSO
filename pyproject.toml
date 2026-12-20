@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lrjo-pso"
+version = "1.0.0"
+description = "LRJO-PSO and JO-PSO for 3-D Multi-UAV Emergency Communication Deployment"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "clarabel>=0.10.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["uav_research*", "baselines*"]
